@@ -138,6 +138,11 @@ export default function Navbar() {
                             Contacto
                         </Link>
                     </li>
+                    <li>
+                        <Link href="/tienda" className={`${item} ${underline}`}>
+                            Tienda
+                        </Link>
+                    </li>
                 </ul>
                 {/* Botón hamburguesa (móvil/tablet) */}
                 <button
@@ -184,6 +189,11 @@ export default function Navbar() {
                     <li>
                         <Link href="/contacto" className="block rounded-lg px-3 py-2 hover:bg-slate-50 text-lg font-medium" onClick={() => setMobileOpen(false)}>
                             Contacto
+                        </Link>
+                    </li>
+                    <li>
+                        <Link href="/tienda" className="block rounded-lg px-3 py-2 hover:bg-slate-50 text-lg font-medium" onClick={() => setMobileOpen(false)}>
+                            Tienda
                         </Link>
                     </li>
                 </ul>
