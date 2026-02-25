@@ -174,6 +174,9 @@ export default function Navbar() {
                             <span className="transition-transform duration-300 group-open:rotate-180"> ▾ </span>
                         </summary>
                         <div className="ml-2 mt-1 space-y-1 border-l pl-3">
+                            <Link href="/servicios" className="block rounded-md px-3 py-2 text-[#E6ECF5] hover:bg-slate-50 text-base font-medium" onClick={() => setMobileOpen(false)}>
+                                Servicios
+                            </Link>
                             <Link href="/residencial" className="block rounded-md px-3 py-2 text-[#E6ECF5] hover:bg-slate-50 text-base font-medium" onClick={() => setMobileOpen(false)}>
                                 Residencial
                             </Link>
