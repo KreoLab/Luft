@@ -9,7 +9,6 @@ export default function Home() {
         <div>
             <Navbar />
             <TiendaDos />
-            <BolitaCarrito />
             <Footer />
         </div>
     );
